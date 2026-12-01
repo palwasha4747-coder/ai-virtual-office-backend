@@ -1,3 +1,4 @@
+
 import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm';
 
 @Entity('employees')
@@ -19,4 +20,10 @@ export class Employee {
 
   @Column()
   avatar!: string;
+
+  @Column({ nullable: true, default: '' })
+  email!: string;
+
+  @Column({ nullable: true, default: '' })
+  phone!: string;
 }
